@@ -32,8 +32,8 @@ apps:
             kubernetesNamespace: google-adk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "LLM"
+          LLMType: API
           hosts:
             - google-adk-demo-svc
             - google-adk-demo-svc.google-adk-demo
@@ -76,7 +76,6 @@ apps:
             kubernetesNamespace: google-adk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-sequential-thinking.google-adk-demo.svc.cluster.local
@@ -102,7 +101,6 @@ apps:
             kubernetesNamespace: google-adk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-brave-search.google-adk-demo.svc.cluster.local
@@ -126,8 +124,8 @@ apps:
             kubernetesNamespace: google-adk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "LLM"
+          LLMType: API
           hosts:
             - litellm.google-adk-demo.svc.cluster.local
             - litellm.google-adk-demo

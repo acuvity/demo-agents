@@ -32,8 +32,8 @@ apps:
             kubernetesNamespace: langgraph-demo
             type: Deployment
         provider:
-          category: App
           providerType: "LLM"
+          LLMType: API
           hosts:
             - langgraph-demo-svc
             - langgraph-demo-svc.langgraph-demo
@@ -76,7 +76,6 @@ apps:
             kubernetesNamespace: langgraph-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-sequential-thinking.langgraph-demo.svc.cluster.local
@@ -102,7 +101,6 @@ apps:
             kubernetesNamespace: langgraph-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-brave-search.langgraph-demo.svc.cluster.local

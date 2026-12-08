@@ -35,8 +35,8 @@ apps:
             kubernetesNamespace: mcp-demo
             type: Deployment
         provider:
-          category: App
           providerType: "LLM"
+          LLMType: API
           hosts:
             - localhost
             - 127.0.0.1
@@ -83,7 +83,6 @@ apps:
             kubernetesNamespace: mcp-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-brave-search.mcp-demo.svc.cluster.local
@@ -118,7 +117,6 @@ apps:
             kubernetesNamespace: mcp-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-fetch.mcp-demo.svc.cluster.local
@@ -153,7 +151,6 @@ apps:
             kubernetesNamespace: mcp-demo
             type: StatefulSet
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-memory.mcp-demo.svc.cluster.local
@@ -188,7 +185,6 @@ apps:
             kubernetesNamespace: mcp-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-sequential-thinking.mcp-demo.svc.cluster.local

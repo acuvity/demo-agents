@@ -32,8 +32,8 @@ apps:
             kubernetesNamespace: openai-sdk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "LLM"
+          LLMType: API
           hosts:
             - openai-sdk-demo-svc
             - openai-sdk-demo-svc.openai-sdk-demo
@@ -76,7 +76,6 @@ apps:
             kubernetesNamespace: openai-sdk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-sequential-thinking.openai-sdk-demo.svc.cluster.local
@@ -102,7 +101,6 @@ apps:
             kubernetesNamespace: openai-sdk-demo
             type: Deployment
         provider:
-          category: App
           providerType: "MCPServer"
           hosts:
             - mcp-server-brave-search.openai-sdk-demo.svc.cluster.local
